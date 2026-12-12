@@ -158,7 +158,7 @@ export default function ProductsPage() {
               <p className="portfolio-product-kicker">MEET FRIENDS THROUGH MUSIC</p>
               <p>
                 Pick your three favourite artists on Vybkick Music Connect.
-                Meet someone in your country or abroad who shares your taste,
+                Meet someone anywhere in the world who shares your taste,
                 swap a song and chat about what you’ve got on repeat.
               </p>
               <a href="https://www.vybkick.com/">Visit Vybkick <ArrowIcon /></a>
