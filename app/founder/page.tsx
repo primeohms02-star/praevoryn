@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 
 import SiteNavigation from "../components/SiteNavigation";
 
+const portfolioUrl = "https://chukwudumebi-orakwue.vercel.app/";
 const founderUrl = "https://www.praevoryn.com/founder";
 const ascendFounderUrl = "https://ascendai.space/founder";
 const founderLinkedInUrl =
@@ -85,7 +86,7 @@ const founderSchema = {
         "Opportunity discovery",
         "Personal development",
       ],
-      sameAs: [founderLinkedInUrl, ascendFounderUrl],
+      sameAs: [portfolioUrl, founderLinkedInUrl, ascendFounderUrl],
       mainEntityOfPage: { "@id": `${founderUrl}#profile-page` },
     },
   ],
@@ -149,6 +150,12 @@ export default function FounderPage() {
             opportunity to move forward.
           </p>
 
+          <div style={{display:"flex",flexWrap:"wrap",columnGap:24}}>
+          <a className="founder-secondary-link" href={portfolioUrl} rel="noreferrer" target="_blank">
+            View personal portfolio
+            <ArrowIcon />
+          </a>
+
           <a
             className="founder-secondary-link"
             href={ascendFounderUrl}
@@ -158,6 +165,8 @@ export default function FounderPage() {
             View ASCEND founder profile
             <ArrowIcon />
           </a>
+
+          </div>
 
           <a
             className="founder-linkedin"
